@@ -89,3 +89,7 @@ ENRICH_FIELD_MAP='{"credit_code":"data.creditCode","scope":"data.scope","staff_s
 ```bash
 python3 tests/test_miner.py
 ```
+
+## License
+
+MIT with an additional No-Claude restriction. See [LICENSE](LICENSE).
